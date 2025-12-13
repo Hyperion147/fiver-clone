@@ -5,9 +5,9 @@ import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 
 const navItems = [
-    { name: 'Features', href: '#how-it-works' },
+    { name: 'Features', href: '#features' },
     { name: 'How It Works', href: '#how-it-works' },
-    { name: 'For Students', href: '#for-students' },
+    { name: 'For Students', href: '/students' },
     { name: 'For Recruiters', href: '#for-recruiters' },
 ];
 
@@ -48,9 +48,10 @@ export default function ResizableNavbar() {
                 >
                     <div className="flex items-center justify-between">
                         {/* Logo */}
-                        <motion.div
+                        <motion.a
                             style={{ scale: logoScale }}
                             whileHover={{ scale: 1.02, y: -1 }}
+                            href="#"
                             className="flex items-center gap-2 cursor-pointer"
                         >
                             <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 via-green-500 to-teal-500 flex items-center justify-center shadow-lg shadow-emerald-500/30">
@@ -59,7 +60,7 @@ export default function ResizableNavbar() {
                             <span className="text-2xl font-bold bg-gradient-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">
                                 StudentHub
                             </span>
-                        </motion.div>
+                        </motion.a>
 
                         {/* Desktop Navigation */}
                         <div className="hidden lg:flex items-center gap-4">

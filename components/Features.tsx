@@ -95,8 +95,8 @@ export default function Features() {
     return (
         <section
             ref={ref}
-            id="how-it-works"
-            className="relative py-24 overflow-hidden"
+            id="features"
+            className="relative py-30 overflow-hidden"
         >
             {/* Animated Background */}
             <div className="absolute inset-0 bg-gradient-to-b from-white via-emerald-50/30 to-white">

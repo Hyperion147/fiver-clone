@@ -47,7 +47,7 @@ export default function HowItWorks() {
     });
 
     return (
-        <section ref={containerRef} className="relative py-24 overflow-hidden bg-gray-50/50">
+        <section ref={containerRef} id="how-it-works" className="relative py-24 overflow-hidden bg-gray-50/50">
             {/* Background Elements */}
             <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]" />
             <div className="absolute left-0 right-0 top-0 h-32 bg-gradient-to-b from-white to-transparent" />
@@ -60,7 +60,7 @@ export default function HowItWorks() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.8 }}
-                    className="text-center mb-24"
+                    className="text-center mb-12"
                 >
                     <h2 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
                         Seamless <span className="bg-gradient-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">Workflow</span>
